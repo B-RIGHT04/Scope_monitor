@@ -1,1 +1,1 @@
-{ "functions": { "api/changes.js": { "maxDuration": 60, "memory": 1024 } } }
+{ "functions": { "api/changes.js": { "maxDuration": 60 } } }
